@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Mineura</string>
+    <string name="tagline">What if it all had a place?</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_walk">Walk</string>
+    <string name="nav_examples">Examples</string>
+    <string name="nav_method">Method</string>
+    <string name="guide_label">Milo Guide</string>
+    <string name="instagram_handle">@mineura.labs</string>
+    <string name="instagram_url">https://instagram.com/mineura.labs</string>
+</resources>

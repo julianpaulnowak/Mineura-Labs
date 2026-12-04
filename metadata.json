@@ -1,0 +1,6 @@
+{
+  "name": "Mineura",
+  "description": "Spatial Memory Palace builder and Method of Loci studio with Milo, your interactive octopus guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
